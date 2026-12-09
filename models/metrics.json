@@ -1,0 +1,13 @@
+{
+  "accuracy": 84.15,
+  "precision": 59.7,
+  "recall": 68.06,
+  "f1": 63.61,
+  "threshold": 0.6,
+  "confusion": {
+    "tn": 1406,
+    "fp": 187,
+    "fn": 130,
+    "tp": 277
+  }
+}
